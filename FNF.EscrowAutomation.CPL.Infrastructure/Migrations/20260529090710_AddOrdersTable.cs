@@ -6,24 +6,22 @@ using Microsoft.EntityFrameworkCore.Migrations;
 namespace FNF.EscrowAutomation.CPL.Infrastructure.Migrations
 {
     /// <inheritdoc />
-    public partial class Mig1 : Migration
+    public partial class AddOrdersTable : Migration
     {
         /// <inheritdoc />
         protected override void Up(MigrationBuilder migrationBuilder)
         {
             migrationBuilder.CreateTable(
-                name: "ExtractedDocuments",
+                name: "Orders",
                 columns: table => new
                 {
-                    Id = table.Column<int>(type: "int", nullable: false)
-                        .Annotation("SqlServer:Identity", "1, 1"),
-                    OrderId = table.Column<string>(type: "nvarchar(max)", nullable: false),
-                    ExtractedJson = table.Column<string>(type: "nvarchar(max)", nullable: false),
+                    OrderId = table.Column<string>(type: "nvarchar(450)", nullable: false),
+                    DocumentPath = table.Column<string>(type: "nvarchar(max)", nullable: false),
                     CreatedAt = table.Column<DateTime>(type: "datetime2", nullable: false)
                 },
                 constraints: table =>
                 {
-                    table.PrimaryKey("PK_ExtractedDocuments", x => x.Id);
+                    table.PrimaryKey("PK_Orders", x => x.OrderId);
                 });
         }
 
@@ -31,7 +29,7 @@ namespace FNF.EscrowAutomation.CPL.Infrastructure.Migrations
         protected override void Down(MigrationBuilder migrationBuilder)
         {
             migrationBuilder.DropTable(
-                name: "ExtractedDocuments");
+                name: "Orders");
         }
     }
 }

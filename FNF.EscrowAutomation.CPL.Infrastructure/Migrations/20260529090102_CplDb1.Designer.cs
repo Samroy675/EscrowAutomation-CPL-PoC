@@ -12,8 +12,8 @@ using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 namespace FNF.EscrowAutomation.CPL.Infrastructure.Migrations
 {
     [DbContext(typeof(AppDbContext))]
-    [Migration("20260528144813_Cpl-Mig1")]
-    partial class CplMig1
+    [Migration("20260529090102_CplDb1")]
+    partial class CplDb1
     {
         /// <inheritdoc />
         protected override void BuildTargetModel(ModelBuilder modelBuilder)

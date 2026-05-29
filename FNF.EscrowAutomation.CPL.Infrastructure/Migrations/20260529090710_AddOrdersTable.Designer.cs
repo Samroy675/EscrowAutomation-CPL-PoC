@@ -12,8 +12,8 @@ using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 namespace FNF.EscrowAutomation.CPL.Infrastructure.Migrations
 {
     [DbContext(typeof(AppDbContext))]
-    [Migration("20260528141237_Mig1")]
-    partial class Mig1
+    [Migration("20260529090710_AddOrdersTable")]
+    partial class AddOrdersTable
     {
         /// <inheritdoc />
         protected override void BuildTargetModel(ModelBuilder modelBuilder)
@@ -47,6 +47,23 @@ namespace FNF.EscrowAutomation.CPL.Infrastructure.Migrations
                     b.HasKey("Id");
 
                     b.ToTable("ExtractedDocuments");
+                });
+
+            modelBuilder.Entity("FNF.EscrowAutomation.CPL.Domain.Entities.Order", b =>
+                {
+                    b.Property<string>("OrderId")
+                        .HasColumnType("nvarchar(450)");
+
+                    b.Property<DateTime>("CreatedAt")
+                        .HasColumnType("datetime2");
+
+                    b.Property<string>("DocumentPath")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.HasKey("OrderId");
+
+                    b.ToTable("Orders");
                 });
 #pragma warning restore 612, 618
         }

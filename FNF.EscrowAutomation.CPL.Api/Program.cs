@@ -15,7 +15,7 @@ builder.Services.AddApplicationServices(builder.Configuration);
 
 builder.Services.AddDbContext<AppDbContext>(options =>
     options.UseSqlServer(
-        builder.Configuration.GetConnectionString("SqlConnectionString"),
+        builder.Configuration["AzureSettings:SqlConnectionString"],
         sqlOptions =>
         {
             sqlOptions.EnableRetryOnFailure();

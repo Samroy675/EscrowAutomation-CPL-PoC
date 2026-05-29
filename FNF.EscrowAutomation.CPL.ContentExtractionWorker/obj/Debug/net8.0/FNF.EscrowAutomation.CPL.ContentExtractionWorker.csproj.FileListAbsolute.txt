@@ -213,3 +213,4 @@ C:\Users\6152789\Documents\CPL PoC\EscrowAutomation-CPL\FNF.EscrowAutomation.CPL
 C:\Users\6152789\Documents\CPL PoC\EscrowAutomation-CPL\FNF.EscrowAutomation.CPL\FNF.EscrowAutomation.CPL.ContentExtractionWorker\obj\Debug\net8.0\FNF.EscrowAutomation.CPL.ContentExtractionWorker.genruntimeconfig.cache
 C:\Users\6152789\Documents\CPL PoC\EscrowAutomation-CPL\FNF.EscrowAutomation.CPL\FNF.EscrowAutomation.CPL.ContentExtractionWorker\obj\Debug\net8.0\ref\FNF.EscrowAutomation.CPL.ContentExtractionWorker.dll
 C:\Users\6152789\Documents\CPL PoC\EscrowAutomation-CPL\FNF.EscrowAutomation.CPL\FNF.EscrowAutomation.CPL.ContentExtractionWorker\bin\Debug\net8.0\Prompts\StructuredExtractionPrompt.md
+C:\Users\6152789\Documents\CPL PoC\EscrowAutomation-CPL\FNF.EscrowAutomation.CPL\FNF.EscrowAutomation.CPL.ContentExtractionWorker\obj\Debug\net8.0\FNF.EscrowAutomation.CPL.ContentExtractionWorker.sourcelink.json

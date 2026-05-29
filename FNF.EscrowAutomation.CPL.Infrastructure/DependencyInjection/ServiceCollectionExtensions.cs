@@ -24,7 +24,8 @@ namespace FNF.EscrowAutomation.CPL.Infrastructure.DependencyInjection
             services.AddScoped<IExtractedDocumentRepository, ExtractedDocumentRepository>();
 
             services.AddDbContext<AppDbContext>(options =>
-            options.UseSqlServer(configuration.GetConnectionString("SqlConnectionString"))); 
+            options.UseSqlServer(configuration["AzureSettings:SqlConnectionString"]));
+
 
             return services;
         }

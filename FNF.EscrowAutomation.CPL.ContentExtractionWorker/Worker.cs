@@ -66,6 +66,10 @@ public class Worker : BackgroundService
                     await _documentIntelligenceService
                         .ExtractTextAsync(orderEvent.DocumentPath);
 
+                Console.WriteLine();
+                Console.WriteLine();
+
+
                 Console.WriteLine(
                     "========== EXTRACTED TEXT ==========");
 
@@ -76,6 +80,9 @@ public class Worker : BackgroundService
 
                 var structuredJson = await _azureOpenAiService.ExtractStructuredDataAsync(extractedText);
 
+                Console.WriteLine();
+                Console.WriteLine();
+
                 Console.WriteLine(
                     "========== STRUCTURED JSON ==========");
 
@@ -83,6 +90,9 @@ public class Worker : BackgroundService
 
                 Console.WriteLine(
                     "====================================");
+
+                Console.WriteLine();
+                Console.WriteLine();
 
                 using var scope = _scopeFactory.CreateScope();
 
@@ -93,6 +103,15 @@ public class Worker : BackgroundService
                     ExtractedJson = structuredJson,
                     CreatedAt = DateTime.UtcNow
                 });
+
+                var publisher = scope.ServiceProvider.GetRequiredService<IServiceBusPublisher>();
+
+                await publisher.PublishAsync(
+                    new ContentExtractedEvent
+                    {
+                        OrderId = orderEvent.OrderId,
+                     },
+                    nameof(ContentExtractedEvent));
             }
         }
 

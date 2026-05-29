@@ -45,6 +45,23 @@ namespace FNF.EscrowAutomation.CPL.Infrastructure.Migrations
 
                     b.ToTable("ExtractedDocuments");
                 });
+
+            modelBuilder.Entity("FNF.EscrowAutomation.CPL.Domain.Entities.Order", b =>
+                {
+                    b.Property<string>("OrderId")
+                        .HasColumnType("nvarchar(450)");
+
+                    b.Property<DateTime>("CreatedAt")
+                        .HasColumnType("datetime2");
+
+                    b.Property<string>("DocumentPath")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.HasKey("OrderId");
+
+                    b.ToTable("Orders");
+                });
 #pragma warning restore 612, 618
         }
     }

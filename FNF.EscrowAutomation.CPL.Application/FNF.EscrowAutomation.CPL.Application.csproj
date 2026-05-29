@@ -16,9 +16,4 @@
     <ProjectReference Include="..\FNF.EscrowAutomation.CPL.Shared\FNF.EscrowAutomation.CPL.Shared.csproj" />
   </ItemGroup>
 
-  <ItemGroup>
-    <Folder Include="Mappings\" />
-    <Folder Include="Behaviors\" />
-  </ItemGroup>
-
 </Project>

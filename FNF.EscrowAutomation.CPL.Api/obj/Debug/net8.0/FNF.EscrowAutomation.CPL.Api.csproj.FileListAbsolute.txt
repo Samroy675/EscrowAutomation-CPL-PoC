@@ -200,3 +200,4 @@ C:\Users\6152789\Documents\CPL PoC\EscrowAutomation-CPL\FNF.EscrowAutomation.CPL
 C:\Users\6152789\Documents\CPL PoC\EscrowAutomation-CPL\FNF.EscrowAutomation.CPL\FNF.EscrowAutomation.CPL.Api\obj\Debug\net8.0\FNF.EscrowAutomation.CPL.Api.pdb
 C:\Users\6152789\Documents\CPL PoC\EscrowAutomation-CPL\FNF.EscrowAutomation.CPL\FNF.EscrowAutomation.CPL.Api\obj\Debug\net8.0\FNF.EscrowAutomation.CPL.Api.genruntimeconfig.cache
 C:\Users\6152789\Documents\CPL PoC\EscrowAutomation-CPL\FNF.EscrowAutomation.CPL\FNF.EscrowAutomation.CPL.Api\obj\Debug\net8.0\ref\FNF.EscrowAutomation.CPL.Api.dll
+C:\Users\6152789\Documents\CPL PoC\EscrowAutomation-CPL\FNF.EscrowAutomation.CPL\FNF.EscrowAutomation.CPL.Api\obj\Debug\net8.0\FNF.EscrowAutomation.CPL.Api.sourcelink.json

@@ -1,5 +1,6 @@
 ﻿using FNF.EscrowAutomation.CPL.Domain.Entities;
 using FNF.EscrowAutomation.CPL.Domain.Interfaces;
+using Microsoft.EntityFrameworkCore;
 
 namespace FNF.EscrowAutomation.CPL.Infrastructure.Persistence
 {
@@ -10,6 +11,12 @@ namespace FNF.EscrowAutomation.CPL.Infrastructure.Persistence
         {
             _context = context;
         }
+
+        public async Task<ExtractedDocument?> GetByOrderIdAsync(string orderId)
+        {
+            return await _context.ExtractedDocuments.FirstOrDefaultAsync(x => x.OrderId == orderId);
+        }
+
         public async Task SaveAsync(ExtractedDocument document)
         {
             if (_context.ExtractedDocuments != null)

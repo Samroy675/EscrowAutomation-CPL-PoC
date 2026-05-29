@@ -2,5 +2,7 @@
 {
     public class ValidationCompletedEvent
     {
+        public string OrderId { get; set; } = string.Empty;
+        public bool IsValid { get; set; }
     }
 }

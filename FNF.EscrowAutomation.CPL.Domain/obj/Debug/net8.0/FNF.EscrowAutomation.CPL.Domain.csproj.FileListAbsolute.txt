@@ -20,3 +20,4 @@ C:\Users\6152789\Documents\CPL PoC\EscrowAutomation-CPL\FNF.EscrowAutomation.CPL
 C:\Users\6152789\Documents\CPL PoC\EscrowAutomation-CPL\FNF.EscrowAutomation.CPL\FNF.EscrowAutomation.CPL.Domain\obj\Debug\net8.0\refint\FNF.EscrowAutomation.CPL.Domain.dll
 C:\Users\6152789\Documents\CPL PoC\EscrowAutomation-CPL\FNF.EscrowAutomation.CPL\FNF.EscrowAutomation.CPL.Domain\obj\Debug\net8.0\FNF.EscrowAutomation.CPL.Domain.pdb
 C:\Users\6152789\Documents\CPL PoC\EscrowAutomation-CPL\FNF.EscrowAutomation.CPL\FNF.EscrowAutomation.CPL.Domain\obj\Debug\net8.0\ref\FNF.EscrowAutomation.CPL.Domain.dll
+C:\Users\6152789\Documents\CPL PoC\EscrowAutomation-CPL\FNF.EscrowAutomation.CPL\FNF.EscrowAutomation.CPL.Domain\obj\Debug\net8.0\FNF.EscrowAutomation.CPL.Domain.sourcelink.json

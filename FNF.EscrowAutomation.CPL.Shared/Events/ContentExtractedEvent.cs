@@ -2,5 +2,6 @@
 {
     public class ContentExtractedEvent
     {
+        public string OrderId { get; set; } = string.Empty;
     }
 }
