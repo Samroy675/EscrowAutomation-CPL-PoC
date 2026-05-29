@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "FNF.EscrowAutomation.CPL.Api\\FNF.EscrowAutomation.CPL.Api.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "FNF.EscrowAutomation.CPL.ContentExtractionWorker\\FNF.EscrowAutomation.CPL.ContentExtractionWorker.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "FNF.EscrowAutomation.CPL.Domain/1.0.0": {
+        "runtime": {
+          "FNF.EscrowAutomation.CPL.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "FNF.EscrowAutomation.CPL.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

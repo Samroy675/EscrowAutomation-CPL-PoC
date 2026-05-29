@@ -1,0 +1,1260 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D1029B36-AA11-4514-B81E-362DCC9A0E18}|FNF.EscrowAutomation.CPL.ValidationWorker\\FNF.EscrowAutomation.CPL.ValidationWorker.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.validationworker\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D1029B36-AA11-4514-B81E-362DCC9A0E18}|FNF.EscrowAutomation.CPL.ValidationWorker\\FNF.EscrowAutomation.CPL.ValidationWorker.csproj|solutionrelative:fnf.escrowautomation.cpl.validationworker\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65090EE7-FF0F-F292-5C57-1CB215EAA42A}|FNF.EscrowAutomation.CPL.ContentExtractionWorker\\FNF.EscrowAutomation.CPL.ContentExtractionWorker.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.contentextractionworker\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{65090EE7-FF0F-F292-5C57-1CB215EAA42A}|FNF.EscrowAutomation.CPL.ContentExtractionWorker\\FNF.EscrowAutomation.CPL.ContentExtractionWorker.csproj|solutionrelative:fnf.escrowautomation.cpl.contentextractionworker\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F36388B2-0D5D-432B-966E-7DBC9934ACD0}|FNF.EscrowAutomation.CPL.Api\\FNF.EscrowAutomation.CPL.Api.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F36388B2-0D5D-432B-966E-7DBC9934ACD0}|FNF.EscrowAutomation.CPL.Api\\FNF.EscrowAutomation.CPL.Api.csproj|solutionrelative:fnf.escrowautomation.cpl.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{253E70A7-664B-4B04-8AB1-8853DFC66519}|FNF.EscrowAutomation.CPL.Shared\\FNF.EscrowAutomation.CPL.Shared.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.shared\\models\\servicebusenvelope.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{253E70A7-664B-4B04-8AB1-8853DFC66519}|FNF.EscrowAutomation.CPL.Shared\\FNF.EscrowAutomation.CPL.Shared.csproj|solutionrelative:fnf.escrowautomation.cpl.shared\\models\\servicebusenvelope.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7695CD58-1EB9-46C3-BAAB-3173CAB68942}|FNF.EscrowAutomation.CPL.Infrastructure\\FNF.EscrowAutomation.CPL.Infrastructure.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.infrastructure\\persistence\\appdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7695CD58-1EB9-46C3-BAAB-3173CAB68942}|FNF.EscrowAutomation.CPL.Infrastructure\\FNF.EscrowAutomation.CPL.Infrastructure.csproj|solutionrelative:fnf.escrowautomation.cpl.infrastructure\\persistence\\appdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4116041E-4BE2-4B23-89BC-BA4DAD7E32C9}|FNF.EscrowAutomation.CPL.Domain\\FNF.EscrowAutomation.CPL.Domain.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.domain\\interfaces\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4116041E-4BE2-4B23-89BC-BA4DAD7E32C9}|FNF.EscrowAutomation.CPL.Domain\\FNF.EscrowAutomation.CPL.Domain.csproj|solutionrelative:fnf.escrowautomation.cpl.domain\\interfaces\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4116041E-4BE2-4B23-89BC-BA4DAD7E32C9}|FNF.EscrowAutomation.CPL.Domain\\FNF.EscrowAutomation.CPL.Domain.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.domain\\enums\\workflowstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4116041E-4BE2-4B23-89BC-BA4DAD7E32C9}|FNF.EscrowAutomation.CPL.Domain\\FNF.EscrowAutomation.CPL.Domain.csproj|solutionrelative:fnf.escrowautomation.cpl.domain\\enums\\workflowstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4116041E-4BE2-4B23-89BC-BA4DAD7E32C9}|FNF.EscrowAutomation.CPL.Domain\\FNF.EscrowAutomation.CPL.Domain.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.domain\\enums\\workfloweventtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4116041E-4BE2-4B23-89BC-BA4DAD7E32C9}|FNF.EscrowAutomation.CPL.Domain\\FNF.EscrowAutomation.CPL.Domain.csproj|solutionrelative:fnf.escrowautomation.cpl.domain\\enums\\workfloweventtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F481BA9C-EA6F-48AB-998D-2D1A5BB767A1}|FNF.EscrowAutomation.CPL.Application\\FNF.EscrowAutomation.CPL.Application.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.application\\handlers\\updateorderstatushandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F481BA9C-EA6F-48AB-998D-2D1A5BB767A1}|FNF.EscrowAutomation.CPL.Application\\FNF.EscrowAutomation.CPL.Application.csproj|solutionrelative:fnf.escrowautomation.cpl.application\\handlers\\updateorderstatushandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F481BA9C-EA6F-48AB-998D-2D1A5BB767A1}|FNF.EscrowAutomation.CPL.Application\\FNF.EscrowAutomation.CPL.Application.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.application\\handlers\\startworkflowhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F481BA9C-EA6F-48AB-998D-2D1A5BB767A1}|FNF.EscrowAutomation.CPL.Application\\FNF.EscrowAutomation.CPL.Application.csproj|solutionrelative:fnf.escrowautomation.cpl.application\\handlers\\startworkflowhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F481BA9C-EA6F-48AB-998D-2D1A5BB767A1}|FNF.EscrowAutomation.CPL.Application\\FNF.EscrowAutomation.CPL.Application.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.application\\handlers\\extractcontenthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F481BA9C-EA6F-48AB-998D-2D1A5BB767A1}|FNF.EscrowAutomation.CPL.Application\\FNF.EscrowAutomation.CPL.Application.csproj|solutionrelative:fnf.escrowautomation.cpl.application\\handlers\\extractcontenthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F481BA9C-EA6F-48AB-998D-2D1A5BB767A1}|FNF.EscrowAutomation.CPL.Application\\FNF.EscrowAutomation.CPL.Application.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.application\\dtos\\validationresultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F481BA9C-EA6F-48AB-998D-2D1A5BB767A1}|FNF.EscrowAutomation.CPL.Application\\FNF.EscrowAutomation.CPL.Application.csproj|solutionrelative:fnf.escrowautomation.cpl.application\\dtos\\validationresultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F481BA9C-EA6F-48AB-998D-2D1A5BB767A1}|FNF.EscrowAutomation.CPL.Application\\FNF.EscrowAutomation.CPL.Application.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.application\\dtos\\orderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F481BA9C-EA6F-48AB-998D-2D1A5BB767A1}|FNF.EscrowAutomation.CPL.Application\\FNF.EscrowAutomation.CPL.Application.csproj|solutionrelative:fnf.escrowautomation.cpl.application\\dtos\\orderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F481BA9C-EA6F-48AB-998D-2D1A5BB767A1}|FNF.EscrowAutomation.CPL.Application\\FNF.EscrowAutomation.CPL.Application.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.application\\dtos\\extractedcontentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F481BA9C-EA6F-48AB-998D-2D1A5BB767A1}|FNF.EscrowAutomation.CPL.Application\\FNF.EscrowAutomation.CPL.Application.csproj|solutionrelative:fnf.escrowautomation.cpl.application\\dtos\\extractedcontentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F481BA9C-EA6F-48AB-998D-2D1A5BB767A1}|FNF.EscrowAutomation.CPL.Application\\FNF.EscrowAutomation.CPL.Application.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.application\\commands\\extractcontentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F481BA9C-EA6F-48AB-998D-2D1A5BB767A1}|FNF.EscrowAutomation.CPL.Application\\FNF.EscrowAutomation.CPL.Application.csproj|solutionrelative:fnf.escrowautomation.cpl.application\\commands\\extractcontentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F481BA9C-EA6F-48AB-998D-2D1A5BB767A1}|FNF.EscrowAutomation.CPL.Application\\FNF.EscrowAutomation.CPL.Application.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.application\\commands\\validateordercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F481BA9C-EA6F-48AB-998D-2D1A5BB767A1}|FNF.EscrowAutomation.CPL.Application\\FNF.EscrowAutomation.CPL.Application.csproj|solutionrelative:fnf.escrowautomation.cpl.application\\commands\\validateordercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F481BA9C-EA6F-48AB-998D-2D1A5BB767A1}|FNF.EscrowAutomation.CPL.Application\\FNF.EscrowAutomation.CPL.Application.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.application\\commands\\updateorderstatuscommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F481BA9C-EA6F-48AB-998D-2D1A5BB767A1}|FNF.EscrowAutomation.CPL.Application\\FNF.EscrowAutomation.CPL.Application.csproj|solutionrelative:fnf.escrowautomation.cpl.application\\commands\\updateorderstatuscommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F481BA9C-EA6F-48AB-998D-2D1A5BB767A1}|FNF.EscrowAutomation.CPL.Application\\FNF.EscrowAutomation.CPL.Application.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.application\\commands\\startworkflowcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F481BA9C-EA6F-48AB-998D-2D1A5BB767A1}|FNF.EscrowAutomation.CPL.Application\\FNF.EscrowAutomation.CPL.Application.csproj|solutionrelative:fnf.escrowautomation.cpl.application\\commands\\startworkflowcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F36388B2-0D5D-432B-966E-7DBC9934ACD0}|FNF.EscrowAutomation.CPL.Api\\FNF.EscrowAutomation.CPL.Api.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.api\\models\\processorderrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F36388B2-0D5D-432B-966E-7DBC9934ACD0}|FNF.EscrowAutomation.CPL.Api\\FNF.EscrowAutomation.CPL.Api.csproj|solutionrelative:fnf.escrowautomation.cpl.api\\models\\processorderrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F36388B2-0D5D-432B-966E-7DBC9934ACD0}|FNF.EscrowAutomation.CPL.Api\\FNF.EscrowAutomation.CPL.Api.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.api\\middleware\\exceptionhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F36388B2-0D5D-432B-966E-7DBC9934ACD0}|FNF.EscrowAutomation.CPL.Api\\FNF.EscrowAutomation.CPL.Api.csproj|solutionrelative:fnf.escrowautomation.cpl.api\\middleware\\exceptionhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F36388B2-0D5D-432B-966E-7DBC9934ACD0}|FNF.EscrowAutomation.CPL.Api\\FNF.EscrowAutomation.CPL.Api.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.api\\extensions\\serviceregistrationextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F36388B2-0D5D-432B-966E-7DBC9934ACD0}|FNF.EscrowAutomation.CPL.Api\\FNF.EscrowAutomation.CPL.Api.csproj|solutionrelative:fnf.escrowautomation.cpl.api\\extensions\\serviceregistrationextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F36388B2-0D5D-432B-966E-7DBC9934ACD0}|FNF.EscrowAutomation.CPL.Api\\FNF.EscrowAutomation.CPL.Api.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.api\\endpoints\\orderendpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F36388B2-0D5D-432B-966E-7DBC9934ACD0}|FNF.EscrowAutomation.CPL.Api\\FNF.EscrowAutomation.CPL.Api.csproj|solutionrelative:fnf.escrowautomation.cpl.api\\endpoints\\orderendpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7695CD58-1EB9-46C3-BAAB-3173CAB68942}|FNF.EscrowAutomation.CPL.Infrastructure\\FNF.EscrowAutomation.CPL.Infrastructure.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7695CD58-1EB9-46C3-BAAB-3173CAB68942}|FNF.EscrowAutomation.CPL.Infrastructure\\FNF.EscrowAutomation.CPL.Infrastructure.csproj|solutionrelative:fnf.escrowautomation.cpl.infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65090EE7-FF0F-F292-5C57-1CB215EAA42A}|FNF.EscrowAutomation.CPL.ContentExtractionWorker\\FNF.EscrowAutomation.CPL.ContentExtractionWorker.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.contentextractionworker\\fnf.escrowautomation.cpl.contentextractionworker.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{65090EE7-FF0F-F292-5C57-1CB215EAA42A}|FNF.EscrowAutomation.CPL.ContentExtractionWorker\\FNF.EscrowAutomation.CPL.ContentExtractionWorker.csproj|solutionrelative:fnf.escrowautomation.cpl.contentextractionworker\\fnf.escrowautomation.cpl.contentextractionworker.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F481BA9C-EA6F-48AB-998D-2D1A5BB767A1}|FNF.EscrowAutomation.CPL.Application\\FNF.EscrowAutomation.CPL.Application.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.application\\fnf.escrowautomation.cpl.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F481BA9C-EA6F-48AB-998D-2D1A5BB767A1}|FNF.EscrowAutomation.CPL.Application\\FNF.EscrowAutomation.CPL.Application.csproj|solutionrelative:fnf.escrowautomation.cpl.application\\fnf.escrowautomation.cpl.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4116041E-4BE2-4B23-89BC-BA4DAD7E32C9}|FNF.EscrowAutomation.CPL.Domain\\FNF.EscrowAutomation.CPL.Domain.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.domain\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4116041E-4BE2-4B23-89BC-BA4DAD7E32C9}|FNF.EscrowAutomation.CPL.Domain\\FNF.EscrowAutomation.CPL.Domain.csproj|solutionrelative:fnf.escrowautomation.cpl.domain\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65090EE7-FF0F-F292-5C57-1CB215EAA42A}|FNF.EscrowAutomation.CPL.ContentExtractionWorker\\FNF.EscrowAutomation.CPL.ContentExtractionWorker.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.contentextractionworker\\subscribers\\validationcompletedsubscriber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65090EE7-FF0F-F292-5C57-1CB215EAA42A}|FNF.EscrowAutomation.CPL.ContentExtractionWorker\\FNF.EscrowAutomation.CPL.ContentExtractionWorker.csproj|solutionrelative:fnf.escrowautomation.cpl.contentextractionworker\\subscribers\\validationcompletedsubscriber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65090EE7-FF0F-F292-5C57-1CB215EAA42A}|FNF.EscrowAutomation.CPL.ContentExtractionWorker\\FNF.EscrowAutomation.CPL.ContentExtractionWorker.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.contentextractionworker\\subscribers\\contentextractedsubscriber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65090EE7-FF0F-F292-5C57-1CB215EAA42A}|FNF.EscrowAutomation.CPL.ContentExtractionWorker\\FNF.EscrowAutomation.CPL.ContentExtractionWorker.csproj|solutionrelative:fnf.escrowautomation.cpl.contentextractionworker\\subscribers\\contentextractedsubscriber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65090EE7-FF0F-F292-5C57-1CB215EAA42A}|FNF.EscrowAutomation.CPL.ContentExtractionWorker\\FNF.EscrowAutomation.CPL.ContentExtractionWorker.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.contentextractionworker\\subscribers\\ordercreatedsubscriber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65090EE7-FF0F-F292-5C57-1CB215EAA42A}|FNF.EscrowAutomation.CPL.ContentExtractionWorker\\FNF.EscrowAutomation.CPL.ContentExtractionWorker.csproj|solutionrelative:fnf.escrowautomation.cpl.contentextractionworker\\subscribers\\ordercreatedsubscriber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65090EE7-FF0F-F292-5C57-1CB215EAA42A}|FNF.EscrowAutomation.CPL.ContentExtractionWorker\\FNF.EscrowAutomation.CPL.ContentExtractionWorker.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.contentextractionworker\\services\\workerorchestratorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65090EE7-FF0F-F292-5C57-1CB215EAA42A}|FNF.EscrowAutomation.CPL.ContentExtractionWorker\\FNF.EscrowAutomation.CPL.ContentExtractionWorker.csproj|solutionrelative:fnf.escrowautomation.cpl.contentextractionworker\\services\\workerorchestratorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65090EE7-FF0F-F292-5C57-1CB215EAA42A}|FNF.EscrowAutomation.CPL.ContentExtractionWorker\\FNF.EscrowAutomation.CPL.ContentExtractionWorker.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.contentextractionworker\\extensions\\workerserviceregistrationextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65090EE7-FF0F-F292-5C57-1CB215EAA42A}|FNF.EscrowAutomation.CPL.ContentExtractionWorker\\FNF.EscrowAutomation.CPL.ContentExtractionWorker.csproj|solutionrelative:fnf.escrowautomation.cpl.contentextractionworker\\extensions\\workerserviceregistrationextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F481BA9C-EA6F-48AB-998D-2D1A5BB767A1}|FNF.EscrowAutomation.CPL.Application\\FNF.EscrowAutomation.CPL.Application.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.application\\interfaces\\icontentextractionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F481BA9C-EA6F-48AB-998D-2D1A5BB767A1}|FNF.EscrowAutomation.CPL.Application\\FNF.EscrowAutomation.CPL.Application.csproj|solutionrelative:fnf.escrowautomation.cpl.application\\interfaces\\icontentextractionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F481BA9C-EA6F-48AB-998D-2D1A5BB767A1}|FNF.EscrowAutomation.CPL.Application\\FNF.EscrowAutomation.CPL.Application.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.application\\interfaces\\iservicebuspublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F481BA9C-EA6F-48AB-998D-2D1A5BB767A1}|FNF.EscrowAutomation.CPL.Application\\FNF.EscrowAutomation.CPL.Application.csproj|solutionrelative:fnf.escrowautomation.cpl.application\\interfaces\\iservicebuspublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{253E70A7-664B-4B04-8AB1-8853DFC66519}|FNF.EscrowAutomation.CPL.Shared\\FNF.EscrowAutomation.CPL.Shared.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.shared\\constants\\topicnames.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{253E70A7-664B-4B04-8AB1-8853DFC66519}|FNF.EscrowAutomation.CPL.Shared\\FNF.EscrowAutomation.CPL.Shared.csproj|solutionrelative:fnf.escrowautomation.cpl.shared\\constants\\topicnames.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4116041E-4BE2-4B23-89BC-BA4DAD7E32C9}|FNF.EscrowAutomation.CPL.Domain\\FNF.EscrowAutomation.CPL.Domain.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.domain\\entities\\extracteddocument.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4116041E-4BE2-4B23-89BC-BA4DAD7E32C9}|FNF.EscrowAutomation.CPL.Domain\\FNF.EscrowAutomation.CPL.Domain.csproj|solutionrelative:fnf.escrowautomation.cpl.domain\\entities\\extracteddocument.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7695CD58-1EB9-46C3-BAAB-3173CAB68942}|FNF.EscrowAutomation.CPL.Infrastructure\\FNF.EscrowAutomation.CPL.Infrastructure.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.infrastructure\\dependencyinjection\\servicecollectionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7695CD58-1EB9-46C3-BAAB-3173CAB68942}|FNF.EscrowAutomation.CPL.Infrastructure\\FNF.EscrowAutomation.CPL.Infrastructure.csproj|solutionrelative:fnf.escrowautomation.cpl.infrastructure\\dependencyinjection\\servicecollectionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{253E70A7-664B-4B04-8AB1-8853DFC66519}|FNF.EscrowAutomation.CPL.Shared\\FNF.EscrowAutomation.CPL.Shared.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.shared\\configurations\\azuresettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{253E70A7-664B-4B04-8AB1-8853DFC66519}|FNF.EscrowAutomation.CPL.Shared\\FNF.EscrowAutomation.CPL.Shared.csproj|solutionrelative:fnf.escrowautomation.cpl.shared\\configurations\\azuresettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7695CD58-1EB9-46C3-BAAB-3173CAB68942}|FNF.EscrowAutomation.CPL.Infrastructure\\FNF.EscrowAutomation.CPL.Infrastructure.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.infrastructure\\persistence\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7695CD58-1EB9-46C3-BAAB-3173CAB68942}|FNF.EscrowAutomation.CPL.Infrastructure\\FNF.EscrowAutomation.CPL.Infrastructure.csproj|solutionrelative:fnf.escrowautomation.cpl.infrastructure\\persistence\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{253E70A7-664B-4B04-8AB1-8853DFC66519}|FNF.EscrowAutomation.CPL.Shared\\FNF.EscrowAutomation.CPL.Shared.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.shared\\events\\ordercreatedevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{253E70A7-664B-4B04-8AB1-8853DFC66519}|FNF.EscrowAutomation.CPL.Shared\\FNF.EscrowAutomation.CPL.Shared.csproj|solutionrelative:fnf.escrowautomation.cpl.shared\\events\\ordercreatedevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{253E70A7-664B-4B04-8AB1-8853DFC66519}|FNF.EscrowAutomation.CPL.Shared\\FNF.EscrowAutomation.CPL.Shared.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.shared\\events\\contentextractedevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{253E70A7-664B-4B04-8AB1-8853DFC66519}|FNF.EscrowAutomation.CPL.Shared\\FNF.EscrowAutomation.CPL.Shared.csproj|solutionrelative:fnf.escrowautomation.cpl.shared\\events\\contentextractedevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{253E70A7-664B-4B04-8AB1-8853DFC66519}|FNF.EscrowAutomation.CPL.Shared\\FNF.EscrowAutomation.CPL.Shared.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.shared\\events\\validationcompletedevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{253E70A7-664B-4B04-8AB1-8853DFC66519}|FNF.EscrowAutomation.CPL.Shared\\FNF.EscrowAutomation.CPL.Shared.csproj|solutionrelative:fnf.escrowautomation.cpl.shared\\events\\validationcompletedevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1029B36-AA11-4514-B81E-362DCC9A0E18}|FNF.EscrowAutomation.CPL.ValidationWorker\\FNF.EscrowAutomation.CPL.ValidationWorker.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.validationworker\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1029B36-AA11-4514-B81E-362DCC9A0E18}|FNF.EscrowAutomation.CPL.ValidationWorker\\FNF.EscrowAutomation.CPL.ValidationWorker.csproj|solutionrelative:fnf.escrowautomation.cpl.validationworker\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65090EE7-FF0F-F292-5C57-1CB215EAA42A}|FNF.EscrowAutomation.CPL.ContentExtractionWorker\\FNF.EscrowAutomation.CPL.ContentExtractionWorker.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.contentextractionworker\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65090EE7-FF0F-F292-5C57-1CB215EAA42A}|FNF.EscrowAutomation.CPL.ContentExtractionWorker\\FNF.EscrowAutomation.CPL.ContentExtractionWorker.csproj|solutionrelative:fnf.escrowautomation.cpl.contentextractionworker\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F36388B2-0D5D-432B-966E-7DBC9934ACD0}|FNF.EscrowAutomation.CPL.Api\\FNF.EscrowAutomation.CPL.Api.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F36388B2-0D5D-432B-966E-7DBC9934ACD0}|FNF.EscrowAutomation.CPL.Api\\FNF.EscrowAutomation.CPL.Api.csproj|solutionrelative:fnf.escrowautomation.cpl.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1029B36-AA11-4514-B81E-362DCC9A0E18}|FNF.EscrowAutomation.CPL.ValidationWorker\\FNF.EscrowAutomation.CPL.ValidationWorker.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.validationworker\\fnf.escrowautomation.cpl.validationworker.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D1029B36-AA11-4514-B81E-362DCC9A0E18}|FNF.EscrowAutomation.CPL.ValidationWorker\\FNF.EscrowAutomation.CPL.ValidationWorker.csproj|solutionrelative:fnf.escrowautomation.cpl.validationworker\\fnf.escrowautomation.cpl.validationworker.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7695CD58-1EB9-46C3-BAAB-3173CAB68942}|FNF.EscrowAutomation.CPL.Infrastructure\\FNF.EscrowAutomation.CPL.Infrastructure.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.infrastructure\\fnf.escrowautomation.cpl.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7695CD58-1EB9-46C3-BAAB-3173CAB68942}|FNF.EscrowAutomation.CPL.Infrastructure\\FNF.EscrowAutomation.CPL.Infrastructure.csproj|solutionrelative:fnf.escrowautomation.cpl.infrastructure\\fnf.escrowautomation.cpl.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4116041E-4BE2-4B23-89BC-BA4DAD7E32C9}|FNF.EscrowAutomation.CPL.Domain\\FNF.EscrowAutomation.CPL.Domain.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.domain\\entities\\validationresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4116041E-4BE2-4B23-89BC-BA4DAD7E32C9}|FNF.EscrowAutomation.CPL.Domain\\FNF.EscrowAutomation.CPL.Domain.csproj|solutionrelative:fnf.escrowautomation.cpl.domain\\entities\\validationresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65090EE7-FF0F-F292-5C57-1CB215EAA42A}|FNF.EscrowAutomation.CPL.ContentExtractionWorker\\FNF.EscrowAutomation.CPL.ContentExtractionWorker.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.contentextractionworker\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65090EE7-FF0F-F292-5C57-1CB215EAA42A}|FNF.EscrowAutomation.CPL.ContentExtractionWorker\\FNF.EscrowAutomation.CPL.ContentExtractionWorker.csproj|solutionrelative:fnf.escrowautomation.cpl.contentextractionworker\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4116041E-4BE2-4B23-89BC-BA4DAD7E32C9}|FNF.EscrowAutomation.CPL.Domain\\FNF.EscrowAutomation.CPL.Domain.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.domain\\fnf.escrowautomation.cpl.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4116041E-4BE2-4B23-89BC-BA4DAD7E32C9}|FNF.EscrowAutomation.CPL.Domain\\FNF.EscrowAutomation.CPL.Domain.csproj|solutionrelative:fnf.escrowautomation.cpl.domain\\fnf.escrowautomation.cpl.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7695CD58-1EB9-46C3-BAAB-3173CAB68942}|FNF.EscrowAutomation.CPL.Infrastructure\\FNF.EscrowAutomation.CPL.Infrastructure.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.infrastructure\\ai\\azureopenaiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7695CD58-1EB9-46C3-BAAB-3173CAB68942}|FNF.EscrowAutomation.CPL.Infrastructure\\FNF.EscrowAutomation.CPL.Infrastructure.csproj|solutionrelative:fnf.escrowautomation.cpl.infrastructure\\ai\\azureopenaiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7695CD58-1EB9-46C3-BAAB-3173CAB68942}|FNF.EscrowAutomation.CPL.Infrastructure\\FNF.EscrowAutomation.CPL.Infrastructure.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.infrastructure\\persistence\\extracteddocumentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7695CD58-1EB9-46C3-BAAB-3173CAB68942}|FNF.EscrowAutomation.CPL.Infrastructure\\FNF.EscrowAutomation.CPL.Infrastructure.csproj|solutionrelative:fnf.escrowautomation.cpl.infrastructure\\persistence\\extracteddocumentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4116041E-4BE2-4B23-89BC-BA4DAD7E32C9}|FNF.EscrowAutomation.CPL.Domain\\FNF.EscrowAutomation.CPL.Domain.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.domain\\interfaces\\iextracteddocumentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4116041E-4BE2-4B23-89BC-BA4DAD7E32C9}|FNF.EscrowAutomation.CPL.Domain\\FNF.EscrowAutomation.CPL.Domain.csproj|solutionrelative:fnf.escrowautomation.cpl.domain\\interfaces\\iextracteddocumentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Worker\\Worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:FNF.EscrowAutomation.CPL.Worker\\Worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F481BA9C-EA6F-48AB-998D-2D1A5BB767A1}|FNF.EscrowAutomation.CPL.Application\\FNF.EscrowAutomation.CPL.Application.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.application\\interfaces\\iazureopenaiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F481BA9C-EA6F-48AB-998D-2D1A5BB767A1}|FNF.EscrowAutomation.CPL.Application\\FNF.EscrowAutomation.CPL.Application.csproj|solutionrelative:fnf.escrowautomation.cpl.application\\interfaces\\iazureopenaiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F481BA9C-EA6F-48AB-998D-2D1A5BB767A1}|FNF.EscrowAutomation.CPL.Application\\FNF.EscrowAutomation.CPL.Application.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.application\\interfaces\\idocumentintelligenceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F481BA9C-EA6F-48AB-998D-2D1A5BB767A1}|FNF.EscrowAutomation.CPL.Application\\FNF.EscrowAutomation.CPL.Application.csproj|solutionrelative:fnf.escrowautomation.cpl.application\\interfaces\\idocumentintelligenceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7695CD58-1EB9-46C3-BAAB-3173CAB68942}|FNF.EscrowAutomation.CPL.Infrastructure\\FNF.EscrowAutomation.CPL.Infrastructure.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.infrastructure\\ai\\documentintelligenceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7695CD58-1EB9-46C3-BAAB-3173CAB68942}|FNF.EscrowAutomation.CPL.Infrastructure\\FNF.EscrowAutomation.CPL.Infrastructure.csproj|solutionrelative:fnf.escrowautomation.cpl.infrastructure\\ai\\documentintelligenceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Professional\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F481BA9C-EA6F-48AB-998D-2D1A5BB767A1}|FNF.EscrowAutomation.CPL.Application\\FNF.EscrowAutomation.CPL.Application.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.application\\interfaces\\ivalidationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F481BA9C-EA6F-48AB-998D-2D1A5BB767A1}|FNF.EscrowAutomation.CPL.Application\\FNF.EscrowAutomation.CPL.Application.csproj|solutionrelative:fnf.escrowautomation.cpl.application\\interfaces\\ivalidationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7695CD58-1EB9-46C3-BAAB-3173CAB68942}|FNF.EscrowAutomation.CPL.Infrastructure\\FNF.EscrowAutomation.CPL.Infrastructure.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.infrastructure\\messaging\\servicebussubscriber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7695CD58-1EB9-46C3-BAAB-3173CAB68942}|FNF.EscrowAutomation.CPL.Infrastructure\\FNF.EscrowAutomation.CPL.Infrastructure.csproj|solutionrelative:fnf.escrowautomation.cpl.infrastructure\\messaging\\servicebussubscriber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7695CD58-1EB9-46C3-BAAB-3173CAB68942}|FNF.EscrowAutomation.CPL.Infrastructure\\FNF.EscrowAutomation.CPL.Infrastructure.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.infrastructure\\messaging\\servicebuspublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7695CD58-1EB9-46C3-BAAB-3173CAB68942}|FNF.EscrowAutomation.CPL.Infrastructure\\FNF.EscrowAutomation.CPL.Infrastructure.csproj|solutionrelative:fnf.escrowautomation.cpl.infrastructure\\messaging\\servicebuspublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{253E70A7-664B-4B04-8AB1-8853DFC66519}|FNF.EscrowAutomation.CPL.Shared\\FNF.EscrowAutomation.CPL.Shared.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.shared\\fnf.escrowautomation.cpl.shared.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{253E70A7-664B-4B04-8AB1-8853DFC66519}|FNF.EscrowAutomation.CPL.Shared\\FNF.EscrowAutomation.CPL.Shared.csproj|solutionrelative:fnf.escrowautomation.cpl.shared\\fnf.escrowautomation.cpl.shared.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F36388B2-0D5D-432B-966E-7DBC9934ACD0}|FNF.EscrowAutomation.CPL.Api\\FNF.EscrowAutomation.CPL.Api.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.api\\fnf.escrowautomation.cpl.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F36388B2-0D5D-432B-966E-7DBC9934ACD0}|FNF.EscrowAutomation.CPL.Api\\FNF.EscrowAutomation.CPL.Api.csproj|solutionrelative:fnf.escrowautomation.cpl.api\\fnf.escrowautomation.cpl.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7695CD58-1EB9-46C3-BAAB-3173CAB68942}|FNF.EscrowAutomation.CPL.Infrastructure\\FNF.EscrowAutomation.CPL.Infrastructure.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.infrastructure\\external\\mockspsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7695CD58-1EB9-46C3-BAAB-3173CAB68942}|FNF.EscrowAutomation.CPL.Infrastructure\\FNF.EscrowAutomation.CPL.Infrastructure.csproj|solutionrelative:fnf.escrowautomation.cpl.infrastructure\\external\\mockspsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F481BA9C-EA6F-48AB-998D-2D1A5BB767A1}|FNF.EscrowAutomation.CPL.Application\\FNF.EscrowAutomation.CPL.Application.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.application\\handlers\\validateorderhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F481BA9C-EA6F-48AB-998D-2D1A5BB767A1}|FNF.EscrowAutomation.CPL.Application\\FNF.EscrowAutomation.CPL.Application.csproj|solutionrelative:fnf.escrowautomation.cpl.application\\handlers\\validateorderhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{253E70A7-664B-4B04-8AB1-8853DFC66519}|FNF.EscrowAutomation.CPL.Shared\\FNF.EscrowAutomation.CPL.Shared.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.shared\\constants\\subscriptionnames.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{253E70A7-664B-4B04-8AB1-8853DFC66519}|FNF.EscrowAutomation.CPL.Shared\\FNF.EscrowAutomation.CPL.Shared.csproj|solutionrelative:fnf.escrowautomation.cpl.shared\\constants\\subscriptionnames.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Worker\\Prompts\\StructuredExtractionPrompt.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:FNF.EscrowAutomation.CPL.Worker\\Prompts\\StructuredExtractionPrompt.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Worker\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:FNF.EscrowAutomation.CPL.Worker\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Worker\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:FNF.EscrowAutomation.CPL.Worker\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Worker\\Extensions\\WorkerServiceRegistrationExtensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:FNF.EscrowAutomation.CPL.Worker\\Extensions\\WorkerServiceRegistrationExtensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Worker\\Services\\WorkerOrchestratorService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:FNF.EscrowAutomation.CPL.Worker\\Services\\WorkerOrchestratorService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Worker\\Subscribers\\ValidationCompletedSubscriber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:FNF.EscrowAutomation.CPL.Worker\\Subscribers\\ValidationCompletedSubscriber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Worker\\Subscribers\\ContentExtractedSubscriber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:FNF.EscrowAutomation.CPL.Worker\\Subscribers\\ContentExtractedSubscriber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Worker\\Subscribers\\OrderCreatedSubscriber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:FNF.EscrowAutomation.CPL.Worker\\Subscribers\\OrderCreatedSubscriber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7695CD58-1EB9-46C3-BAAB-3173CAB68942}|FNF.EscrowAutomation.CPL.Infrastructure\\FNF.EscrowAutomation.CPL.Infrastructure.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.infrastructure\\migrations\\20260528145958_cpl-mig2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7695CD58-1EB9-46C3-BAAB-3173CAB68942}|FNF.EscrowAutomation.CPL.Infrastructure\\FNF.EscrowAutomation.CPL.Infrastructure.csproj|solutionrelative:fnf.escrowautomation.cpl.infrastructure\\migrations\\20260528145958_cpl-mig2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7695CD58-1EB9-46C3-BAAB-3173CAB68942}|FNF.EscrowAutomation.CPL.Infrastructure\\FNF.EscrowAutomation.CPL.Infrastructure.csproj|c:\\users\\6152789\\documents\\cpl poc\\escrowautomation-cpl\\fnf.escrowautomation.cpl\\fnf.escrowautomation.cpl.infrastructure\\migrations\\20260528144813_cpl-mig1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7695CD58-1EB9-46C3-BAAB-3173CAB68942}|FNF.EscrowAutomation.CPL.Infrastructure\\FNF.EscrowAutomation.CPL.Infrastructure.csproj|solutionrelative:fnf.escrowautomation.cpl.infrastructure\\migrations\\20260528144813_cpl-mig1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 13,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IOrderRepository.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Domain\\Interfaces\\IOrderRepository.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Domain\\Interfaces\\IOrderRepository.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Domain\\Interfaces\\IOrderRepository.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Domain\\Interfaces\\IOrderRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T06:55:46.665Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ValidationCompletedSubscriber.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.ContentExtractionWorker\\Subscribers\\ValidationCompletedSubscriber.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.ContentExtractionWorker\\Subscribers\\ValidationCompletedSubscriber.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.ContentExtractionWorker\\Subscribers\\ValidationCompletedSubscriber.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.ContentExtractionWorker\\Subscribers\\ValidationCompletedSubscriber.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T06:43:01.699Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ContentExtractedSubscriber.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.ContentExtractionWorker\\Subscribers\\ContentExtractedSubscriber.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.ContentExtractionWorker\\Subscribers\\ContentExtractedSubscriber.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.ContentExtractionWorker\\Subscribers\\ContentExtractedSubscriber.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.ContentExtractionWorker\\Subscribers\\ContentExtractedSubscriber.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T06:43:00.439Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "WorkerOrchestratorService.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.ContentExtractionWorker\\Services\\WorkerOrchestratorService.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.ContentExtractionWorker\\Services\\WorkerOrchestratorService.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.ContentExtractionWorker\\Services\\WorkerOrchestratorService.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.ContentExtractionWorker\\Services\\WorkerOrchestratorService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T06:42:57.175Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "20260528145958_Cpl-Mig2.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Infrastructure\\Migrations\\20260528145958_Cpl-Mig2.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Infrastructure\\Migrations\\20260528145958_Cpl-Mig2.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Infrastructure\\Migrations\\20260528145958_Cpl-Mig2.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Infrastructure\\Migrations\\20260528145958_Cpl-Mig2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T14:59:58.855Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.ContentExtractionWorker\\Program.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.ContentExtractionWorker\\Program.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.ContentExtractionWorker\\Program.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.ContentExtractionWorker\\Program.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAUwBEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T14:54:19.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "20260528144813_Cpl-Mig1.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Infrastructure\\Migrations\\20260528144813_Cpl-Mig1.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Infrastructure\\Migrations\\20260528144813_Cpl-Mig1.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Infrastructure\\Migrations\\20260528144813_Cpl-Mig1.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Infrastructure\\Migrations\\20260528144813_Cpl-Mig1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T14:48:13.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppDbContextFactory.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Infrastructure\\Persistence\\AppDbContextFactory.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Infrastructure\\Persistence\\AppDbContextFactory.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Infrastructure\\Persistence\\AppDbContextFactory.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Infrastructure\\Persistence\\AppDbContextFactory.cs",
+              "ViewState": "AgIAAAQAAABgZmZmZqYuwAoAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T14:09:40.282Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "OrderCreatedSubscriber.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.ContentExtractionWorker\\Subscribers\\OrderCreatedSubscriber.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.ContentExtractionWorker\\Subscribers\\OrderCreatedSubscriber.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.ContentExtractionWorker\\Subscribers\\OrderCreatedSubscriber.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.ContentExtractionWorker\\Subscribers\\OrderCreatedSubscriber.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T13:41:53.351Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.ValidationWorker\\Program.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.ValidationWorker\\Program.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.ValidationWorker\\Program.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.ValidationWorker\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T13:28:28.201Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "WorkerServiceRegistrationExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.ContentExtractionWorker\\Extensions\\WorkerServiceRegistrationExtensions.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.ContentExtractionWorker\\Extensions\\WorkerServiceRegistrationExtensions.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.ContentExtractionWorker\\Extensions\\WorkerServiceRegistrationExtensions.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.ContentExtractionWorker\\Extensions\\WorkerServiceRegistrationExtensions.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAD4vwsAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T13:26:55.523Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.ValidationWorker\\appsettings.json",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.ValidationWorker\\appsettings.json",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.ValidationWorker\\appsettings.json*",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.ValidationWorker\\appsettings.json*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-28T11:32:01.372Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.ContentExtractionWorker\\appsettings.json",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.ContentExtractionWorker\\appsettings.json",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.ContentExtractionWorker\\appsettings.json*",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.ContentExtractionWorker\\appsettings.json*",
+              "ViewState": "AgIAAAAAAACgmZmZmdkhwAYAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-28T11:31:41.118Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "ExtractedDocumentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Infrastructure\\Persistence\\ExtractedDocumentRepository.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Infrastructure\\Persistence\\ExtractedDocumentRepository.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Infrastructure\\Persistence\\ExtractedDocumentRepository.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Infrastructure\\Persistence\\ExtractedDocumentRepository.cs",
+              "ViewState": "AgIAAAcAAAAAZ2ZmZmYdwA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T11:27:02.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "IExtractedDocumentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Domain\\Interfaces\\IExtractedDocumentRepository.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Domain\\Interfaces\\IExtractedDocumentRepository.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Domain\\Interfaces\\IExtractedDocumentRepository.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Domain\\Interfaces\\IExtractedDocumentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T11:25:42.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ExtractedDocument.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Domain\\Entities\\ExtractedDocument.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Domain\\Entities\\ExtractedDocument.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Domain\\Entities\\ExtractedDocument.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Domain\\Entities\\ExtractedDocument.cs",
+              "ViewState": "AgIAAAEAAABgZmZmZmb0vwQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T11:21:01.059Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Worker.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.ContentExtractionWorker\\Worker.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.ContentExtractionWorker\\Worker.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.ContentExtractionWorker\\Worker.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.ContentExtractionWorker\\Worker.cs",
+              "ViewState": "AgIAAFUAAAAAmJmZmdkgwFsAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T11:17:42.286Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "FNF.EscrowAutomation.CPL.ContentExtractionWorker.csproj",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.ContentExtractionWorker\\FNF.EscrowAutomation.CPL.ContentExtractionWorker.csproj",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.ContentExtractionWorker\\FNF.EscrowAutomation.CPL.ContentExtractionWorker.csproj",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.ContentExtractionWorker\\FNF.EscrowAutomation.CPL.ContentExtractionWorker.csproj",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.ContentExtractionWorker\\FNF.EscrowAutomation.CPL.ContentExtractionWorker.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-28T11:16:00.218Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "FNF.EscrowAutomation.CPL.ValidationWorker.csproj",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.ValidationWorker\\FNF.EscrowAutomation.CPL.ValidationWorker.csproj",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.ValidationWorker\\FNF.EscrowAutomation.CPL.ValidationWorker.csproj",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.ValidationWorker\\FNF.EscrowAutomation.CPL.ValidationWorker.csproj",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.ValidationWorker\\FNF.EscrowAutomation.CPL.ValidationWorker.csproj",
+              "ViewState": "AgIAABMAAADg/////z8lwBcAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-28T11:15:41.062Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "StructuredExtractionPrompt.md",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Worker\\Prompts\\StructuredExtractionPrompt.md",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Worker\\Prompts\\StructuredExtractionPrompt.md",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Worker\\Prompts\\StructuredExtractionPrompt.md",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Worker\\Prompts\\StructuredExtractionPrompt.md",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-05-28T09:46:51.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "IAzureOpenAiService.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Application\\Interfaces\\IAzureOpenAiService.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Application\\Interfaces\\IAzureOpenAiService.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Application\\Interfaces\\IAzureOpenAiService.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Application\\Interfaces\\IAzureOpenAiService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T09:36:08.145Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Professional\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Professional\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Professional\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Professional\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ViewState": "AgIAAOETAAAAaGZmZmYFwOQTAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-05-28T08:52:27.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "IDocumentIntelligenceService.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Application\\Interfaces\\IDocumentIntelligenceService.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Application\\Interfaces\\IDocumentIntelligenceService.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Application\\Interfaces\\IDocumentIntelligenceService.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Application\\Interfaces\\IDocumentIntelligenceService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T08:43:35.528Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Worker.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Worker\\Worker.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Worker\\Worker.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Worker\\Worker.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Worker\\Worker.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T08:06:25.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Worker\\Program.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Worker\\Program.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Worker\\Program.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Worker\\Program.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T11:05:56.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Worker\\appsettings.json",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Worker\\appsettings.json",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Worker\\appsettings.json",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Worker\\appsettings.json",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-26T11:03:39.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Api\\appsettings.json*",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Api\\appsettings.json*",
+              "ViewState": "AgIAAAUAAACwmZmZmZkuwAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-26T10:59:18.368Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "WorkerServiceRegistrationExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Worker\\Extensions\\WorkerServiceRegistrationExtensions.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Worker\\Extensions\\WorkerServiceRegistrationExtensions.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Worker\\Extensions\\WorkerServiceRegistrationExtensions.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Worker\\Extensions\\WorkerServiceRegistrationExtensions.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T10:05:22.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "WorkerOrchestratorService.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Worker\\Services\\WorkerOrchestratorService.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Worker\\Services\\WorkerOrchestratorService.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Worker\\Services\\WorkerOrchestratorService.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Worker\\Services\\WorkerOrchestratorService.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T10:04:26.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "ValidationCompletedSubscriber.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Worker\\Subscribers\\ValidationCompletedSubscriber.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Worker\\Subscribers\\ValidationCompletedSubscriber.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Worker\\Subscribers\\ValidationCompletedSubscriber.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Worker\\Subscribers\\ValidationCompletedSubscriber.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T10:01:32.624Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "ContentExtractedSubscriber.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Worker\\Subscribers\\ContentExtractedSubscriber.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Worker\\Subscribers\\ContentExtractedSubscriber.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Worker\\Subscribers\\ContentExtractedSubscriber.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Worker\\Subscribers\\ContentExtractedSubscriber.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T10:01:11.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "OrderCreatedSubscriber.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Worker\\Subscribers\\OrderCreatedSubscriber.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Worker\\Subscribers\\OrderCreatedSubscriber.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Worker\\Subscribers\\OrderCreatedSubscriber.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Worker\\Subscribers\\OrderCreatedSubscriber.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T10:00:52.031Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ProcessOrderRequest.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Api\\Models\\ProcessOrderRequest.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Api\\Models\\ProcessOrderRequest.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Api\\Models\\ProcessOrderRequest.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Api\\Models\\ProcessOrderRequest.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAABwAQAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T09:51:17.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ExceptionHandlingMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Api\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Api\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Api\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Api\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T09:50:51.624Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ServiceRegistrationExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Api\\Extensions\\ServiceRegistrationExtensions.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Api\\Extensions\\ServiceRegistrationExtensions.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Api\\Extensions\\ServiceRegistrationExtensions.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Api\\Extensions\\ServiceRegistrationExtensions.cs",
+              "ViewState": "AgIAAAUAAACwzMzMzCw4wA0AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T09:50:26.72Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "OrderEndpoint.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Api\\Endpoints\\OrderEndpoint.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Api\\Endpoints\\OrderEndpoint.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Api\\Endpoints\\OrderEndpoint.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Api\\Endpoints\\OrderEndpoint.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T09:46:58.46Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Api\\Program.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Api\\Program.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Api\\Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAUwBUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T09:44:44.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ServiceCollectionExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Infrastructure\\DependencyInjection\\ServiceCollectionExtensions.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Infrastructure\\DependencyInjection\\ServiceCollectionExtensions.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Infrastructure\\DependencyInjection\\ServiceCollectionExtensions.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Infrastructure\\DependencyInjection\\ServiceCollectionExtensions.cs",
+              "ViewState": "AgIAAA8AAADgy8zMzEwXwBUAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T09:43:18.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "MockSpsService.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Infrastructure\\External\\MockSpsService.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Infrastructure\\External\\MockSpsService.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Infrastructure\\External\\MockSpsService.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Infrastructure\\External\\MockSpsService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T09:38:10.569Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "OrderRepository.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Infrastructure\\Persistence\\OrderRepository.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Infrastructure\\Persistence\\OrderRepository.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Infrastructure\\Persistence\\OrderRepository.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Infrastructure\\Persistence\\OrderRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T09:33:23.202Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Infrastructure\\Persistence\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Infrastructure\\Persistence\\AppDbContext.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAcAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T09:29:48.498Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "AzureOpenAiService.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Infrastructure\\AI\\AzureOpenAiService.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Infrastructure\\AI\\AzureOpenAiService.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Infrastructure\\AI\\AzureOpenAiService.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Infrastructure\\AI\\AzureOpenAiService.cs",
+              "ViewState": "AgIAABcAAAAQmZmZmVkhwB8AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T09:23:01.046Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "DocumentIntelligenceService.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Infrastructure\\AI\\DocumentIntelligenceService.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Infrastructure\\AI\\DocumentIntelligenceService.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Infrastructure\\AI\\DocumentIntelligenceService.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Infrastructure\\AI\\DocumentIntelligenceService.cs",
+              "ViewState": "AgIAAAkAAACAaWZmZmb8vw4AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T09:22:36.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "ServiceBusSubscriber.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Infrastructure\\Messaging\\ServiceBusSubscriber.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Infrastructure\\Messaging\\ServiceBusSubscriber.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Infrastructure\\Messaging\\ServiceBusSubscriber.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Infrastructure\\Messaging\\ServiceBusSubscriber.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAgwCgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T09:19:43.524Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "ServiceBusPublisher.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Infrastructure\\Messaging\\ServiceBusPublisher.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Infrastructure\\Messaging\\ServiceBusPublisher.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Infrastructure\\Messaging\\ServiceBusPublisher.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Infrastructure\\Messaging\\ServiceBusPublisher.cs",
+              "ViewState": "AgIAABwAAADgy8zMzIwrwB8AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T09:19:21.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UpdateOrderStatusHandler.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Application\\Handlers\\UpdateOrderStatusHandler.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Application\\Handlers\\UpdateOrderStatusHandler.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Application\\Handlers\\UpdateOrderStatusHandler.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Application\\Handlers\\UpdateOrderStatusHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T09:17:07.398Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "ValidateOrderHandler.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Application\\Handlers\\ValidateOrderHandler.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Application\\Handlers\\ValidateOrderHandler.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Application\\Handlers\\ValidateOrderHandler.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Application\\Handlers\\ValidateOrderHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T09:16:37.91Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ExtractContentHandler.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Application\\Handlers\\ExtractContentHandler.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Application\\Handlers\\ExtractContentHandler.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Application\\Handlers\\ExtractContentHandler.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Application\\Handlers\\ExtractContentHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T09:16:13.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "StartWorkflowHandler.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Application\\Handlers\\StartWorkflowHandler.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Application\\Handlers\\StartWorkflowHandler.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Application\\Handlers\\StartWorkflowHandler.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Application\\Handlers\\StartWorkflowHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T09:15:45.689Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "IValidationService.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Application\\Interfaces\\IValidationService.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Application\\Interfaces\\IValidationService.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Application\\Interfaces\\IValidationService.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Application\\Interfaces\\IValidationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T09:14:15.81Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "IContentExtractionService.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Application\\Interfaces\\IContentExtractionService.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Application\\Interfaces\\IContentExtractionService.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Application\\Interfaces\\IContentExtractionService.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Application\\Interfaces\\IContentExtractionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T09:13:46.082Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "IServiceBusPublisher.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Application\\Interfaces\\IServiceBusPublisher.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Application\\Interfaces\\IServiceBusPublisher.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Application\\Interfaces\\IServiceBusPublisher.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Application\\Interfaces\\IServiceBusPublisher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T09:13:07.259Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ValidationResultDto.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Application\\DTOs\\ValidationResultDto.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Application\\DTOs\\ValidationResultDto.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Application\\DTOs\\ValidationResultDto.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Application\\DTOs\\ValidationResultDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T09:11:20.461Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ExtractedContentDto.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Application\\DTOs\\ExtractedContentDto.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Application\\DTOs\\ExtractedContentDto.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Application\\DTOs\\ExtractedContentDto.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Application\\DTOs\\ExtractedContentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T09:10:55.408Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "OrderDto.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Application\\DTOs\\OrderDto.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Application\\DTOs\\OrderDto.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Application\\DTOs\\OrderDto.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Application\\DTOs\\OrderDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T09:10:25.048Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UpdateOrderStatusCommand.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Application\\Commands\\UpdateOrderStatusCommand.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Application\\Commands\\UpdateOrderStatusCommand.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Application\\Commands\\UpdateOrderStatusCommand.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Application\\Commands\\UpdateOrderStatusCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T09:09:49.97Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ValidateOrderCommand.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Application\\Commands\\ValidateOrderCommand.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Application\\Commands\\ValidateOrderCommand.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Application\\Commands\\ValidateOrderCommand.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Application\\Commands\\ValidateOrderCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T09:09:17.173Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ExtractContentCommand.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Application\\Commands\\ExtractContentCommand.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Application\\Commands\\ExtractContentCommand.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Application\\Commands\\ExtractContentCommand.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Application\\Commands\\ExtractContentCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T09:08:47.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "StartWorkflowCommand.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Application\\Commands\\StartWorkflowCommand.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Application\\Commands\\StartWorkflowCommand.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Application\\Commands\\StartWorkflowCommand.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Application\\Commands\\StartWorkflowCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T09:08:14.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "ValidationResult.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Domain\\Entities\\ValidationResult.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Domain\\Entities\\ValidationResult.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Domain\\Entities\\ValidationResult.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Domain\\Entities\\ValidationResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T08:59:27.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Domain\\Entities\\Order.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Domain\\Entities\\Order.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Domain\\Entities\\Order.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Domain\\Entities\\Order.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAAgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T08:59:01.978Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "WorkflowStatus.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Domain\\Enums\\WorkflowStatus.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Domain\\Enums\\WorkflowStatus.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Domain\\Enums\\WorkflowStatus.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Domain\\Enums\\WorkflowStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T08:58:29.687Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "WorkflowEventType.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Domain\\Enums\\WorkflowEventType.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Domain\\Enums\\WorkflowEventType.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Domain\\Enums\\WorkflowEventType.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Domain\\Enums\\WorkflowEventType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T08:57:52.334Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "FNF.EscrowAutomation.CPL.Domain.csproj",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Domain\\FNF.EscrowAutomation.CPL.Domain.csproj",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Domain\\FNF.EscrowAutomation.CPL.Domain.csproj",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Domain\\FNF.EscrowAutomation.CPL.Domain.csproj",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Domain\\FNF.EscrowAutomation.CPL.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-26T08:56:35.38Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ServiceBusEnvelope.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Shared\\Models\\ServiceBusEnvelope.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Shared\\Models\\ServiceBusEnvelope.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Shared\\Models\\ServiceBusEnvelope.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Shared\\Models\\ServiceBusEnvelope.cs",
+              "ViewState": "AgIAAAEAAAAAAgAAAADQvwUAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T08:55:30.331Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "SubscriptionNames.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Shared\\Constants\\SubscriptionNames.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Shared\\Constants\\SubscriptionNames.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Shared\\Constants\\SubscriptionNames.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Shared\\Constants\\SubscriptionNames.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T08:54:59.64Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "TopicNames.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Shared\\Constants\\TopicNames.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Shared\\Constants\\TopicNames.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Shared\\Constants\\TopicNames.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Shared\\Constants\\TopicNames.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T08:54:30.088Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ValidationCompletedEvent.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Shared\\Events\\ValidationCompletedEvent.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Shared\\Events\\ValidationCompletedEvent.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Shared\\Events\\ValidationCompletedEvent.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Shared\\Events\\ValidationCompletedEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T08:53:49.795Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ContentExtractedEvent.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Shared\\Events\\ContentExtractedEvent.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Shared\\Events\\ContentExtractedEvent.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Shared\\Events\\ContentExtractedEvent.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Shared\\Events\\ContentExtractedEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T08:53:22.435Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "OrderCreatedEvent.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Shared\\Events\\OrderCreatedEvent.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Shared\\Events\\OrderCreatedEvent.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Shared\\Events\\OrderCreatedEvent.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Shared\\Events\\OrderCreatedEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T08:52:53.785Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "AzureSettings.cs",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Shared\\Configurations\\AzureSettings.cs",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Shared\\Configurations\\AzureSettings.cs",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Shared\\Configurations\\AzureSettings.cs",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Shared\\Configurations\\AzureSettings.cs",
+              "ViewState": "AgIAAAkAAACAZmZmZmYAwAUAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T08:51:20.825Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "FNF.EscrowAutomation.CPL.Shared.csproj",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Shared\\FNF.EscrowAutomation.CPL.Shared.csproj",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Shared\\FNF.EscrowAutomation.CPL.Shared.csproj",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Shared\\FNF.EscrowAutomation.CPL.Shared.csproj",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Shared\\FNF.EscrowAutomation.CPL.Shared.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-26T08:48:37.604Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "FNF.EscrowAutomation.CPL.Application.csproj",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Application\\FNF.EscrowAutomation.CPL.Application.csproj",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Application\\FNF.EscrowAutomation.CPL.Application.csproj",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Application\\FNF.EscrowAutomation.CPL.Application.csproj",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Application\\FNF.EscrowAutomation.CPL.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-26T08:32:19.554Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "FNF.EscrowAutomation.CPL.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Infrastructure\\FNF.EscrowAutomation.CPL.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Infrastructure\\FNF.EscrowAutomation.CPL.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Infrastructure\\FNF.EscrowAutomation.CPL.Infrastructure.csproj",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Infrastructure\\FNF.EscrowAutomation.CPL.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-26T08:32:02.407Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "FNF.EscrowAutomation.CPL.Api.csproj",
+              "DocumentMoniker": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Api\\FNF.EscrowAutomation.CPL.Api.csproj",
+              "RelativeDocumentMoniker": "FNF.EscrowAutomation.CPL.Api\\FNF.EscrowAutomation.CPL.Api.csproj",
+              "ToolTip": "C:\\Users\\6152789\\Documents\\CPL PoC\\EscrowAutomation-CPL\\FNF.EscrowAutomation.CPL\\FNF.EscrowAutomation.CPL.Api\\FNF.EscrowAutomation.CPL.Api.csproj",
+              "RelativeToolTip": "FNF.EscrowAutomation.CPL.Api\\FNF.EscrowAutomation.CPL.Api.csproj",
+              "ViewState": "AgIAAA8AAAAAaGZmZuYewBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-26T08:29:15.755Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

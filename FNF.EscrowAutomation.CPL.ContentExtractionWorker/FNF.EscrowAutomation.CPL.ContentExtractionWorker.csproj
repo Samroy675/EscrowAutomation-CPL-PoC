@@ -1,0 +1,33 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Worker">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>dotnet-FNF.EscrowAutomation.CPL.Worker-32426356-f648-4522-bf4e-f3424402b094</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Prompts\StructuredExtractionPrompt.md" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="Prompts\StructuredExtractionPrompt.md">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Azure.AI.DocumentIntelligence" Version="1.0.0" />
+    <PackageReference Include="Azure.AI.OpenAI" Version="2.1.0" />
+    <PackageReference Include="Azure.Messaging.ServiceBus" Version="7.20.1" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="8.0.8" />
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="8.0.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\FNF.EscrowAutomation.CPL.Application\FNF.EscrowAutomation.CPL.Application.csproj" />
+    <ProjectReference Include="..\FNF.EscrowAutomation.CPL.Infrastructure\FNF.EscrowAutomation.CPL.Infrastructure.csproj" />
+    <ProjectReference Include="..\FNF.EscrowAutomation.CPL.Shared\FNF.EscrowAutomation.CPL.Shared.csproj" />
+  </ItemGroup>
+</Project>

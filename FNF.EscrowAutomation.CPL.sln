@@ -1,0 +1,61 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37301.10
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FNF.EscrowAutomation.CPL.Api", "FNF.EscrowAutomation.CPL.Api\FNF.EscrowAutomation.CPL.Api.csproj", "{F36388B2-0D5D-432B-966E-7DBC9934ACD0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FNF.EscrowAutomation.CPL.Application", "FNF.EscrowAutomation.CPL.Application\FNF.EscrowAutomation.CPL.Application.csproj", "{F481BA9C-EA6F-48AB-998D-2D1A5BB767A1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FNF.EscrowAutomation.CPL.Domain", "FNF.EscrowAutomation.CPL.Domain\FNF.EscrowAutomation.CPL.Domain.csproj", "{4116041E-4BE2-4B23-89BC-BA4DAD7E32C9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FNF.EscrowAutomation.CPL.Infrastructure", "FNF.EscrowAutomation.CPL.Infrastructure\FNF.EscrowAutomation.CPL.Infrastructure.csproj", "{7695CD58-1EB9-46C3-BAAB-3173CAB68942}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FNF.EscrowAutomation.CPL.Shared", "FNF.EscrowAutomation.CPL.Shared\FNF.EscrowAutomation.CPL.Shared.csproj", "{253E70A7-664B-4B04-8AB1-8853DFC66519}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FNF.EscrowAutomation.CPL.ValidationWorker", "FNF.EscrowAutomation.CPL.ValidationWorker\FNF.EscrowAutomation.CPL.ValidationWorker.csproj", "{D1029B36-AA11-4514-B81E-362DCC9A0E18}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FNF.EscrowAutomation.CPL.ContentExtractionWorker", "FNF.EscrowAutomation.CPL.ContentExtractionWorker\FNF.EscrowAutomation.CPL.ContentExtractionWorker.csproj", "{65090EE7-FF0F-F292-5C57-1CB215EAA42A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F36388B2-0D5D-432B-966E-7DBC9934ACD0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F36388B2-0D5D-432B-966E-7DBC9934ACD0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F36388B2-0D5D-432B-966E-7DBC9934ACD0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F36388B2-0D5D-432B-966E-7DBC9934ACD0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F481BA9C-EA6F-48AB-998D-2D1A5BB767A1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F481BA9C-EA6F-48AB-998D-2D1A5BB767A1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F481BA9C-EA6F-48AB-998D-2D1A5BB767A1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F481BA9C-EA6F-48AB-998D-2D1A5BB767A1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4116041E-4BE2-4B23-89BC-BA4DAD7E32C9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4116041E-4BE2-4B23-89BC-BA4DAD7E32C9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4116041E-4BE2-4B23-89BC-BA4DAD7E32C9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4116041E-4BE2-4B23-89BC-BA4DAD7E32C9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7695CD58-1EB9-46C3-BAAB-3173CAB68942}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7695CD58-1EB9-46C3-BAAB-3173CAB68942}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7695CD58-1EB9-46C3-BAAB-3173CAB68942}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7695CD58-1EB9-46C3-BAAB-3173CAB68942}.Release|Any CPU.Build.0 = Release|Any CPU
+		{253E70A7-664B-4B04-8AB1-8853DFC66519}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{253E70A7-664B-4B04-8AB1-8853DFC66519}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{253E70A7-664B-4B04-8AB1-8853DFC66519}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{253E70A7-664B-4B04-8AB1-8853DFC66519}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D1029B36-AA11-4514-B81E-362DCC9A0E18}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D1029B36-AA11-4514-B81E-362DCC9A0E18}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D1029B36-AA11-4514-B81E-362DCC9A0E18}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D1029B36-AA11-4514-B81E-362DCC9A0E18}.Release|Any CPU.Build.0 = Release|Any CPU
+		{65090EE7-FF0F-F292-5C57-1CB215EAA42A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{65090EE7-FF0F-F292-5C57-1CB215EAA42A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{65090EE7-FF0F-F292-5C57-1CB215EAA42A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{65090EE7-FF0F-F292-5C57-1CB215EAA42A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1CDD4A95-003D-4B60-A796-6B81333097FC}
+	EndGlobalSection
+EndGlobal

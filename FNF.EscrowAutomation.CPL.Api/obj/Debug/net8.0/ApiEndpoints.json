@@ -1,0 +1,24 @@
+[
+  {
+    "ContainingType": "FNF.EscrowAutomation.CPL.Api.EndPoints.OrderEndpoint\u002B\u003C\u003Ec",
+    "Method": "\u003CMapOrderEndPoints\u003Eb__0_0",
+    "RelativePath": "api/orders/process",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "FNF.EscrowAutomation.CPL.Api.Models.ProcessOrderRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  }
+]
