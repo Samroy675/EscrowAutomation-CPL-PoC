@@ -12,7 +12,7 @@ namespace FNF.EscrowAutomation.CPL.Infrastructure.Persistence
 
         public DbSet<Order> Orders => Set<Order>();
 
-        public DbSet<ValidationResult> ValidationResults => Set<ValidationResult>();
+        public DbSet<ValidationResults> ValidationResults => Set<ValidationResults>();
 
         public DbSet<ExtractedDocument> ExtractedDocuments => Set<ExtractedDocument>();
     }

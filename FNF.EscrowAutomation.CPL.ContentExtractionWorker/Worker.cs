@@ -55,6 +55,18 @@ public class Worker : BackgroundService
         var envelope = JsonSerializer.Deserialize<ServiceBusEnvelope>(
             messageBody);
 
+        if(envelope is null)
+        {
+            await args.CompleteMessageAsync(args.Message);
+            return;
+        }
+
+        if (envelope?.EventType != nameof(OrderCreatedEvent))
+        {
+            await args.CompleteMessageAsync(args.Message);
+            return;
+        }
+
         if (envelope is not null)
         {
             var orderEvent = JsonSerializer.Deserialize<OrderCreatedEvent>(
@@ -97,6 +109,9 @@ public class Worker : BackgroundService
                 using var scope = _scopeFactory.CreateScope();
 
                 var repository = scope.ServiceProvider.GetRequiredService<IExtractedDocumentRepository>();
+
+                structuredJson = structuredJson.Replace("```json","").Replace("```", "").Trim();
+
                 await repository.SaveAsync(new ExtractedDocument
                 {
                     OrderId = orderEvent.OrderId,
@@ -114,8 +129,7 @@ public class Worker : BackgroundService
                     nameof(ContentExtractedEvent));
             }
         }
-
-        await args.CompleteMessageAsync(args.Message);
+            await args.CompleteMessageAsync(args.Message);
     }
 
     private Task HandleErrorAsync(

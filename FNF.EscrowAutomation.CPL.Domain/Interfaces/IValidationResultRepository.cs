@@ -4,6 +4,6 @@ namespace FNF.EscrowAutomation.CPL.Domain.Interfaces
 {
     public interface IValidationResultRepository
     {
-        Task SaveAsync(ValidationResult result);
+        Task SaveAsync(ValidationResults result);
     }
 }

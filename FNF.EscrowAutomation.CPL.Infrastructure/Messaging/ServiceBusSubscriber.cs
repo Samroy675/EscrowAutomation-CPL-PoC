@@ -19,7 +19,7 @@ public class ServiceBusSubscriber
 
         _serviceBusProcessor = client.CreateProcessor(
             _azureSettings.TopicName,
-            "content-extraction-sub",
+            _azureSettings.SubscriptionName,
             new ServiceBusProcessorOptions());
     }
 

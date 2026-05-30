@@ -13,13 +13,10 @@ namespace FNF.EscrowAutomation.CPL.Infrastructure.Persistence
             _context = context;
         }
 
-        public async Task SaveAsync(ValidationResult result)
+        public async Task SaveAsync(ValidationResults result)
         {
-            if (_context.ExtractedDocuments != null)
-            {
-                await _context.ValidationResults.AddAsync(result);
-                await _context.SaveChangesAsync();
-            }
+            await _context.ValidationResults.AddAsync(result);
+            await _context.SaveChangesAsync();
         }
     }
 }

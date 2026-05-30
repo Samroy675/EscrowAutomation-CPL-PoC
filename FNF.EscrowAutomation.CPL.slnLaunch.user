@@ -9,6 +9,10 @@
       {
         "Path": "FNF.EscrowAutomation.CPL.ContentExtractionWorker\\FNF.EscrowAutomation.CPL.ContentExtractionWorker.csproj",
         "Action": "Start"
+      },
+      {
+        "Path": "FNF.EscrowAutomation.CPL.ValidationWorker\\FNF.EscrowAutomation.CPL.ValidationWorker.csproj",
+        "Action": "Start"
       }
     ]
   }

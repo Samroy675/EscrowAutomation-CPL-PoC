@@ -4,6 +4,7 @@
     {
         public string ServiceBusConnectionString { get; set; } = default!;
         public string TopicName { get; set; } = default!;
+        public string SubscriptionName { get; set; } = default!;
 
 
         public string DocumentIntelligenceEndpoint { get; set; } = default!;

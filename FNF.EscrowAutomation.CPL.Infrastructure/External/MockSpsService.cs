@@ -10,7 +10,7 @@ namespace FNF.EscrowAutomation.CPL.Infrastructure.External
             return Task.FromResult(new OrderValidationDto
             {
                 EscrowReferenceNumber = "ESC-REF-2024-NY-00583",
-                BeneficiaryName = "Silverstone Realty Holdings lnc",
+                BeneficiaryName = "Silverstone Realty Holdings Inc.",
                 EscrowAmount = "USD 1,250,000.00"
             });
         }

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FNF.EscrowAutomation.CPL.Domain")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+017cc332e94a04b4eb3f7b87d74d87fb308583d8")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+daf8212df22b51a0b5d662bdd7c56d6c5d0aaaf9")]
 [assembly: System.Reflection.AssemblyProductAttribute("FNF.EscrowAutomation.CPL.Domain")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FNF.EscrowAutomation.CPL.Domain")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

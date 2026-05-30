@@ -1,5 +1,6 @@
 using Azure.Messaging.ServiceBus;
 using FNF.EscrowAutomation.CPL.Application.Interfaces;
+using FNF.EscrowAutomation.CPL.Domain.Entities;
 using FNF.EscrowAutomation.CPL.Domain.Interfaces;
 using FNF.EscrowAutomation.CPL.Infrastructure.Messaging;
 using FNF.EscrowAutomation.CPL.Shared.Events;
@@ -97,26 +98,56 @@ public class Worker : BackgroundService
             return;
         }
 
-        //var validationResult =
-        //    await validationService.ValidateAsync(
-        //        extractedDocument.ExtractedJson);
-
-        //_logger.LogInformation(
-        //    "Validation completed for OrderId {OrderId}. Result: {Result}",
-        //    contentExtractedEvent.OrderId,
-        //    validationResult.IsValid);
+        var validationResult =
+    await validationService.ValidateOrderAsync(
+        contentExtractedEvent.OrderId,
+        extractedDocument.ExtractedJson);
 
         var validationResultRepository =
             scope.ServiceProvider
                 .GetRequiredService<IValidationResultRepository>();
 
-        //await validationResultRepository.SaveAsync(validationResult);
+        var orderRepository =
+            scope.ServiceProvider
+                .GetRequiredService<IOrderRepository>();
+
+        var resultEntity = new ValidationResults
+        {
+            OrderId = contentExtractedEvent.OrderId,
+            IsValid = validationResult.IsValid,
+            ValidationDetails =
+                string.Join("; ", validationResult.Errors),
+            CreatedAt = DateTime.UtcNow
+        };
+
+        await validationResultRepository.SaveAsync(resultEntity);
+
+        var order =
+            await orderRepository.GetByOrderIdAsync(
+                contentExtractedEvent.OrderId);
+
+        if (order != null)
+        {
+            order.ValidationStatus =
+                validationResult.IsValid
+                    ? "Validated"
+                    : "ValidationFailed";
+
+            order.UpdatedAt = DateTime.UtcNow;
+
+            await orderRepository.UpdateAsync(order);
+        }
+
+        _logger.LogInformation(
+            "Validation completed for OrderId {OrderId}. Result: {Result}",
+            contentExtractedEvent.OrderId,
+            validationResult.IsValid);
 
         await args.CompleteMessageAsync(args.Message);
     }
 
     private Task HandleErrorAsync(
-        ProcessErrorEventArgs args)
+        ProcessErrorEventArgs args) 
     {
         _logger.LogError(
             args.Exception,

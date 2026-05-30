@@ -3,7 +3,7 @@
 Return ONLY valid JSON.
 
 Expected JSON format:
-```json
+```
 {
   "escrowReferenceNumber": "",
   "agreementDate": "",
